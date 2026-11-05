@@ -6,31 +6,42 @@ author_profile: true
 ---
 
 {% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+  <div class="wordwrap" style="margin-bottom: 1.5em;">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
 {% endif %}
 
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
+{% assign pubs = site.publications | sort: "date" | reverse %}
+{% assign years = pubs | group_by_exp: "p", "p.date | date: '%Y'" %}
+{% for year in years %}
+<section class="pub-year">
+  <h2 class="pub-year__label">{{ year.name }}</h2>
+  <div class="pub-year__list">
+    {% for post in year.items %}
+    {% assign year_str = post.date | date: "%Y" %}
+    <article class="pub-row">
+      <h3 class="pub-row__title"><a href="{{ post.paperurl | default: post.url | prepend: base_path }}">{{ post.title }}</a></h3>
+      {% if post.authors %}<p class="pub-authors">{{ post.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
+      <div class="pub-row__meta">
+        <span class="pub-row__venue">{% if post.venue contains year_str %}{{ post.venue }}{% else %}{{ post.venue }} {{ year_str }}{% endif %}</span>
+        {% if post.paperurl %}<a class="pub-row__link" href="{{ post.paperurl }}">Paper</a>{% endif %}
+        {% if post.pressurl %}<a class="pub-row__link" href="{{ post.pressurl }}">{{ post.presslabel }}</a>{% endif %}
+        {% if post.excerpt %}<button type="button" class="pub-row__link" aria-expanded="false" data-abstract-toggle>Abstract</button>{% endif %}
+      </div>
+      {% if post.excerpt %}<div class="pub-row__abstract" hidden>{{ post.content | markdownify }}</div>{% endif %}
+    </article>
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+  </div>
+</section>
+{% endfor %}
 
-
-
+<script>
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-abstract-toggle]");
+    if (!btn) return;
+    var abs = btn.closest(".pub-row").querySelector(".pub-row__abstract");
+    var open = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", String(!open));
+    abs.hidden = open;
+  });
+</script>

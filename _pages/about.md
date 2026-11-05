@@ -43,7 +43,8 @@ We show that local LLM agents can easily remove traces of their own actions, oft
 **From AutoResearch to Continual AutoResearch: Do Agents Learn Across Tasks?**  
 <span class="pub-authors">**Jeremy Qin**, Ruizhi Deng, Mohamed Osama Ahmed, Frederick Tung, Leo Feng</span>  
 *NeurIPS 2026 MetaAgents Workshop*  
-We introduce Continual AutoResearch to evaluate whether AI research agents retain and transfer experience across sequential ML tasks, finding that persistent state improves research efficiency but not consistently final performance.
+We introduce Continual AutoResearch to evaluate whether AI research agents retain and transfer experience across sequential ML tasks, finding that persistent state improves research efficiency but not consistently final performance.  
+[[Paper]](https://arxiv.org/abs/2611.05108)
 
 **Automated Design of Graph Search Strategies for Algorithmic Optimization**  
 <span class="pub-authors">Gwen Legate, Ruizhi Deng, Leo Feng, **Jeremy Qin**, Mohamed Osama Ahmed, Frederick Tung, Greg Mori</span>  
