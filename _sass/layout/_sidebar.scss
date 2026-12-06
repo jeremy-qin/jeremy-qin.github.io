@@ -40,6 +40,13 @@
     padding-right: 0;
   }
 
+  // Once fixed, a % width resolves against the viewport rather than #main,
+  // so the sidebar would drift into the content column. Pin it instead;
+  // .page and .archive are offset to match.
+  @media screen and (min-width: $sidebar-screen-min-width) {
+    width: $sidebar-link-max-width;
+  }
+
   h2, h3, h4, h5, h6 {
     margin-bottom: 0;
     font-family: $sans-serif-narrow;

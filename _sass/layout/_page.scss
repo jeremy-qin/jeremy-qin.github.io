@@ -23,6 +23,16 @@
     @include suffix(2 of 12);
   }
 
+  // Clear the fixed-width sidebar (see _sidebar.scss)
+  @media screen and (min-width: $sidebar-screen-min-width) {
+    float: none;
+    width: auto;
+    max-width: 760px;
+    margin-left: $sidebar-link-max-width + 50px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
   .page__inner-wrap {
     @include full();
 
