@@ -454,13 +454,13 @@
 }
 
 // Papers on the Publications page and the About page's list (.pub-list),
-// each on the same faint panel (semi-transparent so it works in both themes)
+// each on the same faint panel (color set per theme)
 .pub-row,
 .page__content .pub-list > p {
   margin: 0 0 0.75em;
   padding: 1em 1.25em;
   border-radius: $border-radius;
-  background: rgba(127, 127, 127, 0.05);
+  background: var(--global-pub-bg-color);
 }
 
 .pub-year .pub-row__title {

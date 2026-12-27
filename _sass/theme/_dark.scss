@@ -51,6 +51,7 @@ html[data-theme="dark"] {
     --global-text-color                 : #{$text};
     --global-text-color-light           : #{$light-gray};
     --global-thead-color                : #{$background-lighter};
+    --global-pub-bg-color               : #23262d;
 }
 
 /* GitHub's near-black brand color is invisible on the dark background */
