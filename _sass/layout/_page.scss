@@ -453,13 +453,14 @@
   }
 }
 
-.pub-row {
-  padding: 1em 0;
-  border-top: 1px solid var(--global-border-color);
-
-  &:first-child {
-    border-top: 0;
-  }
+// Papers on the Publications page and the About page's list (.pub-list),
+// each on the same faint panel (semi-transparent so it works in both themes)
+.pub-row,
+.page__content .pub-list > p {
+  margin: 0 0 0.75em;
+  padding: 1em 1.25em;
+  border-radius: $border-radius;
+  background: rgba(127, 127, 127, 0.05);
 }
 
 .pub-year .pub-row__title {

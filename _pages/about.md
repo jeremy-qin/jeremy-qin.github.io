@@ -9,7 +9,7 @@ redirect_from:
 
 I am a PhD student at the **Max Planck Institute for Intelligent Systems** and the **ELLIS Institute T&uuml;bingen** under the supervision of [**Maksym Andriushchenko**](https://www.andriushchenko.me/) in the **AI Safety and Alignment** group. I am also an [**HFC Scale AI Fellow**](https://hfc.scale.com/) working with [Eyon Jang](https://www.eyonjang.me/). I completed my Masters in Artificial Intelligence at Universit&eacute; de Montr&eacute;al, Mila and CRCHUM, co-advised by [Prof. Bang Liu](https://www-labs.iro.umontreal.ca/~liubang/) and [Dr. Quoc Nguyen](https://www.chumontreal.qc.ca/en/crchum/chercheurs/quoc-dinh-nguyen) as part of the Applied Computational Linguistics Lab.
 
-My current research focuses on understanding and evaluating long-horizon capabilities of AI agents, with particular emphasis on quantifying potential risks associated with increasingly autonomous AI systems. My main focus is **alignment**, and in particular **automating alignment research** with AI agents, as part of broader **automated AI R&D**. During my Masters, I explored how large language models can be aligned and calibrated by leveraging insights from model interpretability, with a focus on concept-based explanations.
+My current research focuses on understanding and evaluating long-horizon capabilities of AI agents, with particular emphasis on quantifying potential risks associated with increasingly autonomous AI systems. My main research focus is on automating AI safety with agents, as part of broader automated AI R&D. During my Masters, I explored how large language models can be aligned and calibrated by leveraging insights from model interpretability, with a focus on concept-based explanations.
 
 I am broadly interested in:
 - **Automated AI Safety**
@@ -33,6 +33,8 @@ Working on automated AI R&D.
 ---
 
 # Selected Publications
+
+<div class="pub-list" markdown="1">
 
 **LLM Agents Can Easily Tamper With Their Own Traces**  
 <span class="pub-authors">**Jeremy Qin**\*, David Schmotz\*, Derck Prinzhorn, Luca Beurer-Kellner, Ameya Prabhu, Maksym Andriushchenko <em>(\* equal contribution)</em></span>  
@@ -86,3 +88,5 @@ We build and assess multilingual stereotypes across different LLMs.
 *Findings of EMNLP 2024*  
 We propose a novel method for eliciting LLM confidence in Medical QA by leveraging insights from medical atypical presentations.  
 [[Paper]](https://aclanthology.org/2024.findings-emnlp.142.pdf)
+
+</div>
