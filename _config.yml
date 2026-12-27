@@ -26,8 +26,8 @@ author:
   name             : "Jeremy Qin"
   pronouns         : # example: "she/her"  
   bio              : "PhD Student"
-  location         : "Tubingen, Germany"
-  employer         : "Ellis Institute Tubingen & MPI-IS"
+  location         : "Tübingen, Germany"
+  employer         : "ELLIS Institute Tübingen & MPI-IS"
   uri              : # URL
   email            : "jeremy.qin@tue.ellis.eu" 
 
@@ -131,7 +131,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 :  # Social media default site image
-og_description           :  # Social media default site image description
+og_description           : "PhD student at the ELLIS Institute Tübingen and the Max Planck Institute for Intelligent Systems, working on AI alignment and automated alignment research." # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -179,6 +179,10 @@ exclude:
   - README
   - tmp
   - vendor
+  - CONTRIBUTING.md
+  - docker-compose.yaml
+  - markdown_generator
+  - scripts
 keep_files:
   - .git
   - .svn

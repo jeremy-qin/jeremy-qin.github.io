@@ -7,13 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD student at the **Max-Planck Institute for Intelligent Systems** and the **ELLIS Institute of Tubingen** under the supervision of [**Maksym Andriushchenko**](https://www.andriushchenko.me/) in the **AI Safety and Alignment** group. I am also an [**HFC Scale AI Fellow**](https://hfc.scale.com/) working with [Eyon Jang](https://www.eyonjang.me/). I completed my Masters in Artificial Intelligence at Universit&eacute; de Montr&eacute;al, Mila and CRCHUM, co-advised by [Prof. Bang Liu](https://www-labs.iro.umontreal.ca/~liubang/) and [Dr. Quoc Nguyen](https://www.chumontreal.qc.ca/en/crchum/chercheurs/quoc-dinh-nguyen) as part of the Applied Computational Linguistics Lab.
+I am a PhD student at the **Max Planck Institute for Intelligent Systems** and the **ELLIS Institute T&uuml;bingen** under the supervision of [**Maksym Andriushchenko**](https://www.andriushchenko.me/) in the **AI Safety and Alignment** group. I am also an [**HFC Scale AI Fellow**](https://hfc.scale.com/) working with [Eyon Jang](https://www.eyonjang.me/). I completed my Masters in Artificial Intelligence at Universit&eacute; de Montr&eacute;al, Mila and CRCHUM, co-advised by [Prof. Bang Liu](https://www-labs.iro.umontreal.ca/~liubang/) and [Dr. Quoc Nguyen](https://www.chumontreal.qc.ca/en/crchum/chercheurs/quoc-dinh-nguyen) as part of the Applied Computational Linguistics Lab.
 
 My current research focuses on understanding and evaluating long-horizon capabilities of AI agents, with particular emphasis on quantifying potential risks associated with increasingly autonomous AI systems. My main focus is **alignment**, and in particular **automating alignment research** with AI agents, as part of broader **automated AI R&D**. During my Masters, I explored how large language models can be aligned and calibrated by leveraging insights from model interpretability, with a focus on concept-based explanations.
 
 I am broadly interested in:
-- **Evaluation** of AI agent capabilities
-- **AI Safety** and LLM alignment
+- **Automated AI Safety**
+- **Actionable Interpretability**
 - **LLM Post-training**
 
 During my undergraduate and graduate studies, I also led the UdeM AI undergraduate club, organizing networking and conference events. Outside of research, I am a big fan of racket sports.
